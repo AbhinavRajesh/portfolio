@@ -202,3 +202,7 @@ These rules govern where new code goes. They survived the restructure — apply 
 - **Reversible changes** (edits, local commits, branch operations on a feature branch): proceed.
 - **Hard-to-reverse or shared-state actions** (`git push`, force push, PR creation, Vercel env changes, deleting branches, rewriting history): ask first.
 - **When in doubt about a UI change**: run `yarn dev`, open the page, verify the golden path and the affected edge case. Say what you tested.
+
+## Session handoff
+
+See `HANDOFF.md` in the project root for a running log of what each session did and what's left. Update it at the end of every session.

@@ -88,7 +88,7 @@ const WorkList = ({ entries }: { entries: WorkEntry[] }) => {
         <WorkItem
           key={`${entry.company}-${entry.period}`}
           entry={entry}
-          defaultOpen={i === 1}
+          defaultOpen={i === 0}
         />
       ))}
     </ul>
