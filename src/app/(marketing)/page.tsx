@@ -11,18 +11,16 @@ const Home = () => {
       <header className="space-y-4">
         <div className="flex items-baseline justify-between gap-4">
           <h1 className="text-xl font-medium">{config.userData.name}</h1>
-          <span className="font-mono text-xs text-muted">Kochi, IN</span>
+          <span className="font-mono text-xs text-muted">Bengaluru, IN</span>
         </div>
         <p className="leading-7 text-foreground">
-          Software engineer based in India, currently at{" "}
-          <AccentLink href="https://google.com">
-            Google
-          </AccentLink>
-          . Previously worked at{" "}
+          Software engineer based in Bengaluru, India, currently at{" "}
+          <AccentLink href="https://google.com">Google</AccentLink>. Previously
+          at{" "}
           <AccentLink href="https://www.victoriassecret.com">
             Victoria&apos;s Secret & Co
           </AccentLink>
-          and consulted for{" "}
+          , and have consulted for{" "}
           <AccentLink href="https://github.com">GitHub</AccentLink> on projects
           serving millions of developers. I care about fast, accessible web
           experiences — clean UIs backed by solid code.

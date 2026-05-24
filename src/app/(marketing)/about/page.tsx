@@ -31,16 +31,33 @@ const About = () => {
 
       <section className="space-y-4">
         <p className="leading-7">
-          I&apos;m a full-stack developer based in{" "}
-          <span className="text-foreground">Kochi, Kerala</span>, currently
-          working as a frontend developer at{" "}
+          I&apos;m a software engineer based in{" "}
+          <span className="text-foreground">Bengaluru, Karnataka</span>,
+          currently at{" "}
+          <AccentLink href="https://google.com">Google</AccentLink>. Before
+          that I spent nearly three years as a frontend developer at{" "}
           <AccentLink href="https://www.victoriassecret.com">
             Victoria&apos;s Secret & Co
           </AccentLink>
-          . Before that I spent close to two years as a DevRel intern at{" "}
-          <AccentLink href="https://github.com">GitHub</AccentLink>, designing
-          and building the regional sites for India and Brazil — together
-          serving more than 13 million developers.
+          , shipping accessibility, auth, and analytics features across the
+          storefront — and most recently contributing to the UFE (Unified
+          Frontend Experience) initiative.
+        </p>
+        <p className="leading-7">
+          I&apos;ve also consulted for{" "}
+          <AccentLink href="https://github.com">GitHub</AccentLink> multiple
+          times — building the{" "}
+          <AccentLink href="https://githubconstellation.com">
+            GitHub Constellation India
+          </AccentLink>{" "}
+          site for both the 2024 and 2026 editions. Earlier I spent close to
+          two years as a DevRel intern at GitHub, designing and building{" "}
+          <AccentLink href="https://githubindia.com">githubindia.com</AccentLink>{" "}
+          and{" "}
+          <AccentLink href="https://githubbrasil.com">
+            githubbrasil.com
+          </AccentLink>{" "}
+          — together serving more than 13 million developers.
         </p>
         <p className="leading-7">
           I studied Computer Science at the{" "}
@@ -56,10 +73,9 @@ const About = () => {
           I work mostly on the frontend, but I&apos;m comfortable across the
           stack and enjoy reaching for whatever tool fits the problem. These
           days I&apos;m sharpening{" "}
-          <span className="text-foreground">Go</span> on the side, playing with{" "}
-          <span className="text-foreground">React Native</span> at work as part
-          of the UFE initiative, and tinkering with small CLI utilities and
-          tooling for projects of my own.
+          <span className="text-foreground">Go</span> on the side and
+          tinkering with small CLI utilities and tooling for projects of my
+          own.
         </p>
         <p className="leading-7">
           Outside of work I write the occasional note on my{" "}
