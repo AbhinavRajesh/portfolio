@@ -8,7 +8,90 @@ export const work: WorkEntry[] = [
     period: "May 2026 — Present",
     companyUrl: "https://google.com",
     tags: ["Full-time", "Hybrid"],
-    summary: <>Joining a new team as a fullstack engineer.</>,
+    summary: (
+      <>
+        Full-stack engineer on Google Play&apos;s Digital Gifting team, owning
+        web storefront experiences (
+        <AccentLink href="https://play.google.com">play.google.com</AccentLink>)
+        alongside Android, backend services, and analytics.
+      </>
+    ),
+    bullets: [
+      <>
+        Unlocked signed-out browsing and crawlability on Play&apos;s web gift
+        card customization flow — deferred sign-in to checkout across API
+        gateway, server, and frontend, cut{" "}
+        <span className="text-foreground">3 redundant RPCs</span> per anonymous
+        request, and shipped per-brand SEO metadata verified by{" "}
+        <span className="text-foreground">
+          24 automated visual regression &amp; accessibility snapshots
+        </span>{" "}
+        (desktop/mobile, light/dark).
+      </>,
+      <>
+        Fixed critical technical SEO and HTML defects on the gifting web
+        storefront — eliminated conflicting duplicate canonical tags across
+        localized pages, added <code>CollectionPage</code> JSON-LD structured
+        data, enforced localized SERP meta length limits across markets, and
+        removed malformed duplicate <code>&lt;body&gt;</code> markup.
+      </>,
+      <>
+        Migrated seasonal web storefront banners to a declarative,
+        schema-validated config pipeline with CORS-enabled static asset hosting
+        — cutting rollout turnaround from multi-day releases to{" "}
+        <span className="text-foreground">~1 hour with zero code changes</span>,
+        and reducing Lottie animation payloads by{" "}
+        <span className="text-foreground">75%</span> (749 KB → 188 KB at 60
+        fps).
+      </>,
+      <>
+        Diagnosed an SSO redirect bug overwriting organic web traffic referrers
+        and designed a zero-backend-change URL-parameter attribution solution
+        projected to recover{" "}
+        <span className="text-foreground">
+          90%+ of affected browsing journeys
+        </span>
+        ; also authored an automated XML sitemap design covering{" "}
+        <span className="text-foreground">200+ storefront brand pages</span>{" "}
+        with <span className="text-foreground">~1-hour freshness</span>.
+      </>,
+      <>
+        Built end-to-end streaming telemetry and purchase-funnel attribution for
+        Play Store Apps &amp; Games Home top-navigation entry points across{" "}
+        <span className="text-foreground">8 markets</span> — shipping{" "}
+        <span className="text-foreground">
+          4 real-time impression/click metrics
+        </span>{" "}
+        and{" "}
+        <span className="text-foreground">
+          2 dedicated BI acquisition channels
+        </span>{" "}
+        with zero client releases.
+      </>,
+      <>
+        Led architecture and A/B rollout of targeted gifting placements on
+        Google Play&apos;s <span className="text-foreground">You</span> tab
+        across <span className="text-foreground">3 markets</span> — safely
+        ramping to <span className="text-foreground">50% traffic</span> with
+        zero latency or crash regressions, and built a full-stack
+        post-app-install discovery banner across Android (Kotlin MVVM) and
+        backend services.
+      </>,
+      <>
+        Expanded the global digital gift card catalog across{" "}
+        <span className="text-foreground">7 markets</span> (US, UK, CA, AU, DE,
+        FR, MX) — launching <span className="text-foreground">45+ brands</span>{" "}
+        to production.
+      </>,
+    ],
+    stack: [
+      "TypeScript",
+      "Java",
+      "Kotlin",
+      "Protocol Buffers",
+      "SQL",
+      "gRPC",
+    ],
   },
   {
     company: "Victoria's Secret & Co.",
